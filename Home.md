@@ -3,8 +3,7 @@ Welcome to the 1to49 wiki!
 현재 내가 알고있는 해결방법, 한줄에 5개이상의 버튼 배치하려면 버튼 각각의 크기설정해줘야함
 
 
-2.
-private, public, 오버헤드,싱글톤패턴,lazy initailization, static 키워드, 바인딩
+2.private, public, 오버헤드,싱글톤패턴,lazy initailization, static 키워드, 바인딩
 database access object, ArrayList, hashmap, 예외처리 throws Exception
 함수형 프로그래밍, mysql 대소문자 구별안함
 milli 천분의 1초
