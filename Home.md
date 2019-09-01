@@ -4,7 +4,7 @@ Welcome to the 1to49 wiki!
 
 
 2.이번에 한번 봤던것들:
-오버헤드,싱글톤패턴,lazy initailization, static 키워드, 바인딩
+private, public, 오버헤드,싱글톤패턴,lazy initailization, static 키워드, 바인딩
 database access object, ArrayList, hashmap, 예외처리 throws Exception
 함수형 프로그래밍, mysql 대소문자 구별안함
 milli 천분의 1초
@@ -12,5 +12,11 @@ micro 백만분의 1초
 nano 십억분의 1초
 elapse 시간이 흐르다
 
-3.느낀점
-영어공부 열심히 해야겠다.
+
+3.개선해야할점
+변수명은 조금 더 심사숙고해서 지어야겠다.
+잘 알지도 못하면서, 무의식적으로 라인수를 늘려야겠다는 생각, 직감에 의존해서 어떻게든 돌아가겠지하며 채워넣으려는 마인드는
+좀 내려놓아야겠다. 
+
+
+
